@@ -577,6 +577,7 @@ function load(){
     if (!Array.isArray(state.shopping)) state.shopping = [];
     if (!Array.isArray(state.finance)) state.finance = [];
     if (!Array.isArray(state.accounts)) state.accounts = [];
+    if (!Array.isArray(state.assets)) state.assets = [];
     if (!Array.isArray(state.loans)) state.loans = [];
     if (!state.password) state.password = PASS;
     state.theme = 'dark';
@@ -1920,7 +1921,7 @@ function renderFinanzas(){
   let html = `<div class="seg">${tabs.map(([id,lb])=>`<button class="${view===id?'on':''}" onclick="setFinView('${id}')">${lb}</button>`).join('')}</div>`;
   if (view==='mes') html += renderFinMes();
   else if (view==='anual') html += renderFinAnual();
-  else if (view==='cuentas') html += renderFinCuentas();
+  else if (view==='capital' || view==='cuentas') html += renderFinCapital();
   else if (view==='prestamos') html += renderFinPrestamos();
   else html += renderFinMoves();
   return html;
