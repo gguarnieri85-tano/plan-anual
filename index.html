@@ -1717,7 +1717,7 @@ function renderLimpieza(){
     if (isToday) border += 'outline:2px solid #ff2d92;outline-offset:-5px;';
     const dayStyle = `min-height:72px;cursor:default;${futureShift?'background:#ffd60a33;':''}${border}`;
     cells += `<div class="day" style="${dayStyle}" title="${isHol?esc(hol[ds]):''}">
-      <span class="dnum">${d}</span>
+      <span class="dnum" style="${isHol?'color:#ff453a;font-weight:700':''}">${d}</span>
       <label style="font-size:10px;color:${tue?'var(--blue)':'var(--muted)'}">M <select onchange="setClean('${ds}','MARY',this.value)" style="width:48px;background:var(--fill);color:${selColor(mv)};border:0;border-radius:4px;padding:1px;font-weight:700">${hourOpts(mv)}</select></label>
       <label style="font-size:10px;color:${thu?'var(--blue)':'var(--muted)'}">G <select onchange="setClean('${ds}','GIADA',this.value)" style="width:48px;background:var(--fill);color:${selColor(gv)};border:0;border-radius:4px;padding:1px;font-weight:700">${hourOpts(gv)}</select></label>
     </div>`;
