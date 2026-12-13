@@ -1401,7 +1401,7 @@ async function exportJSON(){
     year:state.year, country:state.country, weekStartsMonday:state.weekStartsMonday,
     nightIsWork:state.nightIsWork, theme:state.theme, lang:state.lang,
     extraHolidays:state.extraHolidays, types:state.types, events:state.events,
-    trips:state.trips||[], shopping:state.shopping||[], finance:state.finance||[], aviationKey:state.aviationKey||''
+    trips:state.trips||[], shopping:state.shopping||[], finance:state.finance||[], accounts:state.accounts||[], loans:state.loans||[], aviationKey:state.aviationKey||''
   },null,2);
   const name = `plan-anual-${state.year}.json`;
   const dir = await ensureDir();
