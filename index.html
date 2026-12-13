@@ -1930,6 +1930,8 @@ function renderFinAnual(){
   </div>
   <div class="group-title">Ingresos vs egresos por mes</div>
   <div class="inset" style="padding:12px">${barChart(rows)}</div>
+  <div class="group-title">Gastos del año</div>
+  ${pieChart(yearMoves())}
   ${table}
   ${rub}`;
 }
