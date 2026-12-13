@@ -745,6 +745,7 @@ function unlock(){
   const v = document.getElementById('lockInput').value;
   if (v === (state.pin || PASS)) {
     locked = false;
+    document.body.classList.remove('locked');
     document.getElementById('lockScreen').style.display = 'none';
     document.getElementById('lockInput').value = '';
     pinBuf = '';
