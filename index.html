@@ -1616,7 +1616,7 @@ function printPlan(){
   document.title = t('printTitle') + ' ' + state.year + ' v' + APP_VER;
   setTimeout(() => {
     window.print();
-    document.documentElement.setAttribute('data-theme', prevTheme==='light'?'light':'dark');
+    document.documentElement.setAttribute('data-theme', 'light');
     document.getElementById('printSheet').innerHTML = '';
   }, 120);
 }
