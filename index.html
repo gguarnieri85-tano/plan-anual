@@ -665,7 +665,7 @@ function clearDirty(){
 function localSaveOnly(){
   localStorage.setItem(LS, JSON.stringify({
     year:state.year, country:state.country, weekStartsMonday:state.weekStartsMonday,
-    nightIsWork:state.nightIsWork, theme:'dark', lang:state.lang,
+    nightIsWork:state.nightIsWork, theme:'light', lang:state.lang,
     extraHolidays:state.extraHolidays, types:state.types, events:state.events,
     trips:state.trips||[], shopping:state.shopping||[], cleaning:state.cleaning||[], finance:state.finance||[], accounts:state.accounts||[], assets:state.assets||[], loans:state.loans||[], aviationKey:state.aviationKey||'',
     password: state.password || PASS, annualLeave: Number(state.annualLeave)||0, prevYearDays: Number(state.prevYearDays)||0
