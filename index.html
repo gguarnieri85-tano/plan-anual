@@ -280,6 +280,9 @@ body.locked .phone { visibility:hidden; }
 <div class="sheet" id="sheet" onclick="if(event.target===this)closeSheet()">
   <div class="box" id="sheetBox"></div>
 </div>
+<div class="alertbox" id="pendingBox" onclick="if(event.target===this)this.classList.remove('on')">
+  <div class="card" id="pendingCard"></div>
+</div>
 <div class="alertbox" id="statusBox">
   <div class="card" style="text-align:center">
     <h2 id="statusMsg" style="margin:0">Actualizando app</h2>
