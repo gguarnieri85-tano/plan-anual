@@ -31,7 +31,7 @@
 * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
 html, body { margin:0; height:100%; background:var(--bg); color:var(--text);
   font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif; font-size:16px; }
-body { background-image: var(--season-bg, none); background-size: cover; background-position: center; background-attachment: fixed; }
+body { background-size: cover; background-position: center; background-attachment: fixed; }
 body::before { content:''; position:fixed; inset:0; background:rgba(0,0,0,.42); pointer-events:none; z-index:0; opacity:0; }
 body.season::before { opacity:1; }
 .phone { position:relative; z-index:1; max-width:none; width:100%; margin:0; min-height:100%; display:flex; flex-direction:row; }
@@ -295,7 +295,7 @@ const LS = 'planAnual.v1';
 const APP_VER = '1.12.5';
 const I18N = {
   es: {
-    calendar:'Calendario', totals:'Totales', types:'Tipos', options:'Opciones',
+    calendar:'Plan Anual', totals:'Totales', types:'Tipos', options:'Opciones',
     annualPlan:'Calendario Familia', eventTypes:'Tipos de evento',
     workdays:'Días hábiles en trabajo', nights:'Noches marcadas', holidays:'Feriados',
     workdaysFull:'Días hábiles trabajando', workdaysHint:'L–V menos feriados y ausencias',
